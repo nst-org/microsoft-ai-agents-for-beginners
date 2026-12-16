@@ -1,0 +1,19 @@
+## F1-0148 - Understanding chainlit.md
+
+# 1. What is this ?
+
+This file is about customizing welcome screen of chainlit application, providing it's documention and discord community link.
+EVIDENCE - "To modify the welcome screen, edit the chainlit.md file at the root of your project"
+
+# 2. Who or what uses it ?
+Chainlit is a framework that helps developers prototype, debug and share applications built on Large Language Models (LLMs).It is intended for developers who build applications using Chainlit. 
+EVIDENCE - "Chainlit is a powerful tool designed to help you prototype, debug and share applications built on top of LLMs."
+
+# 3. What are it's main parts?
+The file consists of four main parts: a welcome message, an introduction to Chainlit, useful links to documentation and the Discord community, and instructions for customising the welcome screen.
+EVIDENCE - "Welcome to Chainlit!" , "Welcome screen" , "To modify the welcome screen, edit the chainlit.md file at the root of your project"
+
+# 4. How would someone run or view it?
+The chainlit.md file can be viewed directly on GitHub or opened in a Markdown editor such as VS Code. To display its contents as a welcome screen, place it in the root directory of a Chainlit project and run the application using the command chainlit run app.py. The welcome screen will then appear in the browser.
+
+
