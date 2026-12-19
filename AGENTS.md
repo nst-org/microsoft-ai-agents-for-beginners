@@ -287,7 +287,7 @@ Each lesson follows a consistent pattern:
 
 ### Code Sample Naming
 
-Format: `<lesson-number>-python-agent-framework.ipynb`
+Format: `<lesson-number>-python-agent-framework.ipynb` (some lessons use '<lesson-number>-<topic>.ipynb')
 - `01-python-agent-framework.ipynb` - Lesson 1, MAF Python
 - `14-sequential.ipynb` - Lesson 14, MAF advanced patterns
 - `16-python-agent-framework.ipynb` - Lesson 16, production customer-support agent
