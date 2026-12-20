@@ -152,7 +152,8 @@ async def run_long_running_task(server_url: str):
                     # Resume existing task
                     print("🔄 Resuming long-running task...")
                     metadata = ClientMessageMetadata(
-                        resumption_token=existing_tokens["resumption_token"]
+                        resumption_token=existing_tokens["resumption_token"],
+                        on_resumption_token_update=on_resumption_token_update,
                     )
                 else:
                     # Start new task
