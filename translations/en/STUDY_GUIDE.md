@@ -64,7 +64,7 @@ As you work through the lessons, you have a few provider options:
 - **Foundry Local** — run models fully on-device through an OpenAI-compatible API (no cloud, no API keys). Ideal for offline or cost-free experimentation. See [Course Setup](./00-course-setup/README.md).
 - **MiniMax** — an OpenAI-compatible provider with large-context models, usable as a drop-in alternative.
 
-> **Note:** GitHub Models is deprecated (retiring July 2026) and does not support the Responses API. The samples have been updated to use Azure OpenAI / Microsoft Foundry instead.
+> **Note:** GitHub Models was fully retired on July 30, 2026 and does not support the Responses API. The samples have been updated to use Azure OpenAI / Microsoft Foundry instead.
 
 ## Choose Your Learning Path
 
