@@ -36,7 +36,10 @@ For AI Agents, context is what drives the planning of an AI Agent to take certai
 
 ### Prompt Engineering vs Context Engineering
 
+
 Prompt engineering is focused on a single set of static instructions to effectively guide the AI Agents with a set of rules.  Context engineering is how to manage a dynamic set of information, including the initial prompt, to ensure that the AI Agent has what it needs over time. The main idea around context engineering is to make this process repeatable and reliable.
+
+**Example:** A travel assistant uses prompt engineering to decide how to respond politely. Context engineering provides the user's destination, budget, and travel dates to give more relevant recommendations.
 
 ### Types of Context
 
