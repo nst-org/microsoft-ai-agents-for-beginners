@@ -118,13 +118,19 @@ This is useful in cases where specific models or tools are required for completi
 Tools can be defined both when defining the agent:
 
 ```python
-def get_attractions( location: Annotated[str, Field(description="The location to get the top tourist attractions for")], ) -> str: """Get the top tourist attractions for a given location.""" return f"The top attractions for {location} are." 
+def get_attractions(
+    location: Annotated[str, Field(description="The location to get the top tourist attractions for")],
+) -> str:
+    """Get the top tourist attractions for a given location."""
+    return f"The top attractions for {location} are."
 
 
-# When creating a ChatAgent directly 
-
-agent = ChatAgent( chat_client=OpenAIChatClient(), instructions="You are a helpful assistant", tools=[get_attractions]
-
+# When creating a ChatAgent directly
+agent = ChatAgent(
+    chat_client=OpenAIChatClient(),
+    instructions="You are a helpful assistant",
+    tools=[get_attractions],
+)
 ```
 
 and also when running the agent:
