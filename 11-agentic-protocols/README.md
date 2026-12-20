@@ -40,6 +40,16 @@ MCP operates on a **client-server architecture** and the core components are:
 
 • **Servers** are lightweight programs that expose specific capabilities.
 
+. **How They Work Together:**
+
+In a typical MCP interaction, the Host application contains an MCP Client.
+The Client establishes and maintains a connection with an MCP Server.
+The Server provides tools, resources, and prompts that the Host application
+can make available to the AI model.
+
+For example, a code editor can act as the Host, its MCP integration as
+the Client, and a file-system integration as the Server.
+
 Included in the protocol are three core primitives which are the capabilities of an MCP Server:
 
 • **Tools**: These are discrete actions or functions an AI agent can call to perform an action. For example, a weather service might expose a "get weather" tool, or an e-commerce server might expose a "purchase product" tool. MCP servers advertise each tool's name, description, and input/output schema in their capabilities listing.
